@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Google+Sans+Display:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+/* ────────────────────────────────────────────────
+   Sakura Pastelería — Light Theme
+   Cherry blossom pinks, ivory whites, soft lavender
+   ──────────────────────────────────────────────── */
+:root {
+  /* Base surfaces */
+  --background: oklch(0.985 0.006 355);
+  --foreground: oklch(0.22 0.03 340);
+
+  /* Card surfaces */
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.03 340);
+
+  /* Popover */
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.03 340);
+
+  /* Primary — Sakura pink */
+  --primary: oklch(0.80 0.09 355);
+  --primary-foreground: oklch(0.20 0.03 340);
+
+  /* Secondary — gentle lavender */
+  --secondary: oklch(0.91 0.04 285);
+  --secondary-foreground: oklch(0.30 0.06 285);
+
+  /* Muted — light blush gray */
+  --muted: oklch(0.95 0.015 355);
+  --muted-foreground: oklch(0.55 0.025 340);
+
+  /* Accent — warm cream / peach */
+  --accent: oklch(0.94 0.04 65);
+  --accent-foreground: oklch(0.30 0.05 65);
+
+  /* Destructive — soft rose red */
+  --destructive: oklch(0.62 0.20 20);
+
+  /* Structural */
+  --border: oklch(0.88 0.02 355);
+  --input: oklch(0.88 0.02 355);
+  --ring: oklch(0.80 0.09 355);
+  --radius: 0.75rem;
+
+  /* Chart palette — kawaii pastels */
+  --chart-1: oklch(0.80 0.09 355); /* Sakura pink */
+  --chart-2: oklch(0.73 0.09 285); /* Soft lavender */
+  --chart-3: oklch(0.78 0.10 165); /* Mint green */
+  --chart-4: oklch(0.82 0.09 65);  /* Warm peach */
+  --chart-5: oklch(0.76 0.09 225); /* Sky blue */
+
+  /* Sidebar */
+  --sidebar: oklch(0.975 0.008 355);
+  --sidebar-foreground: oklch(0.22 0.03 340);
+  --sidebar-primary: oklch(0.80 0.09 355);
+  --sidebar-primary-foreground: oklch(0.20 0.03 340);
+  --sidebar-accent: oklch(0.93 0.02 355);
+  --sidebar-accent-foreground: oklch(0.30 0.03 340);
+  --sidebar-border: oklch(0.88 0.02 355);
+  --sidebar-ring: oklch(0.80 0.09 355);
+}
+
+/* ────────────────────────────────────────────────
+   Sakura Pastelería — Dark Theme
+   Deep plum/mauve — kawaii even in the dark
+   ──────────────────────────────────────────────── */
+.dark {
+  --background: oklch(0.17 0.04 300);
+  --foreground: oklch(0.94 0.02 355);
+
+  --card: oklch(0.21 0.04 300);
+  --card-foreground: oklch(0.94 0.02 355);
+
+  --popover: oklch(0.21 0.04 300);
+  --popover-foreground: oklch(0.94 0.02 355);
+
+  --primary: oklch(0.76 0.11 355);
+  --primary-foreground: oklch(0.17 0.04 300);
+
+  --secondary: oklch(0.28 0.06 285);
+  --secondary-foreground: oklch(0.88 0.04 285);
+
+  --muted: oklch(0.24 0.04 300);
+  --muted-foreground: oklch(0.60 0.04 300);
+
+  --accent: oklch(0.26 0.04 300);
+  --accent-foreground: oklch(0.90 0.04 65);
+
+  --destructive: oklch(0.60 0.20 20);
+
+  --border: oklch(0.28 0.04 300);
+  --input: oklch(0.28 0.04 300);
+  --ring: oklch(0.76 0.11 355);
+
+  --chart-1: oklch(0.76 0.11 355);
+  --chart-2: oklch(0.70 0.09 285);
+  --chart-3: oklch(0.74 0.10 165);
+  --chart-4: oklch(0.78 0.09 65);
+  --chart-5: oklch(0.72 0.09 225);
+
+  --sidebar: oklch(0.14 0.04 300);
+  --sidebar-foreground: oklch(0.94 0.02 355);
+  --sidebar-primary: oklch(0.76 0.11 355);
+  --sidebar-primary-foreground: oklch(0.17 0.04 300);
+  --sidebar-accent: oklch(0.21 0.04 300);
+  --sidebar-accent-foreground: oklch(0.94 0.02 355);
+  --sidebar-border: oklch(0.28 0.04 300);
+  --sidebar-ring: oklch(0.76 0.11 355);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Tabular numbers for data display */
+  .tabular-nums,
+  [data-tabular-nums] {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+
+@layer base {
+  :root {
+    --font-sans: 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Google Sans Display', 'Google Sans', ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+}
+
+/* ────────────────────────────────────────────────
+   Print styles — thermal receipt (80mm)
+   ──────────────────────────────────────────────── */
+@media print {
+  @page {
+    size: 80mm auto;
+    margin: 4mm;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11px;
+    font-family: 'Courier New', monospace;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  nav, aside, header, footer {
+    display: none !important;
+  }
+
+  .receipt-print {
+    display: block !important;
+    width: 72mm;
+    margin: 0 auto;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+/* ────────────────────────────────────────────────
+   Subtle sakura petal background pattern
+   ──────────────────────────────────────────────── */
+.sakura-bg {
+  background-image:
+    radial-gradient(circle at 20% 80%, oklch(0.95 0.04 355 / 0.4) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, oklch(0.93 0.03 285 / 0.3) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, oklch(0.96 0.02 65 / 0.2) 0%, transparent 70%);
+}
+
+/* ────────────────────────────────────────────────
+   Micro-interaction utilities
+   ──────────────────────────────────────────────── */
+@layer utilities {
+  .press-scale {
+    @apply transition-transform duration-100 ease-out active:scale-[0.97];
+  }
+
+  .hover-lift {
+    @apply transition-transform duration-200 ease-out hover:scale-[1.02];
+  }
+
+  .card-shadow {
+    box-shadow:
+      0 1px 2px oklch(0.22 0.03 340 / 0.04),
+      0 2px 4px oklch(0.22 0.03 340 / 0.04),
+      0 4px 8px oklch(0.22 0.03 340 / 0.04),
+      0 0 0 1px oklch(0.88 0.02 355 / 0.6);
+  }
+
+  .card-shadow-hover {
+    box-shadow:
+      0 2px 4px oklch(0.22 0.03 340 / 0.06),
+      0 4px 8px oklch(0.22 0.03 340 / 0.08),
+      0 8px 16px oklch(0.22 0.03 340 / 0.06),
+      0 0 0 1px oklch(0.88 0.02 355 / 0.6);
+  }
+
+  /* Smooth stagger animation utility */
+  .stagger-1 { animation-delay: 0ms; }
+  .stagger-2 { animation-delay: 50ms; }
+  .stagger-3 { animation-delay: 100ms; }
+  .stagger-4 { animation-delay: 150ms; }
+  .stagger-5 { animation-delay: 200ms; }
+  .stagger-6 { animation-delay: 250ms; }
+
+  /* Image outline */
+  .img-outline {
+    outline: 1px solid oklch(0.22 0.03 340 / 0.08);
+    outline-offset: -1px;
+  }
+}
